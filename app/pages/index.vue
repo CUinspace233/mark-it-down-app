@@ -1,19 +1,19 @@
 <template>
   <div>
     <UPageHero
-      title="Nuxt Starter Template"
-      description="A production-ready starter template powered by Nuxt UI. Build beautiful, accessible, and performant applications in minutes, not hours."
+      :title="t('welcome')"
+      :description="t('description')"
       :links="[
         {
-          label: 'Get started',
+          label: t('getStarted'),
           to: 'https://ui.nuxt.com/docs/getting-started/installation/nuxt',
           target: '_blank',
           trailingIcon: 'i-lucide-arrow-right',
           size: 'xl'
         },
         {
-          label: 'Use this template',
-          to: 'https://github.com/nuxt-ui-templates/starter',
+          label: t('viewOnGitHub'),
+          to: 'https://github.com/CUinspace233/mark-it-down-app',
           target: '_blank',
           icon: 'i-simple-icons-github',
           size: 'xl',
@@ -69,20 +69,20 @@
 
     <UPageSection>
       <UPageCTA
-        title="Ready to build your next Nuxt app?"
-        description="Join thousands of developers building with Nuxt and Nuxt UI. Get this template and start shipping today."
+        :title="t('readyToBuild')"
+        :description="t('ctaDescription')"
         variant="subtle"
         :links="[
           {
-            label: 'Start building',
+            label: t('getStarted'),
             to: 'https://ui.nuxt.com/docs/getting-started/installation/nuxt',
             target: '_blank',
             trailingIcon: 'i-lucide-arrow-right',
             color: 'neutral'
           },
           {
-            label: 'View on GitHub',
-            to: 'https://github.com/nuxt-ui-templates/starter',
+            label: t('viewOnGitHub'),
+            to: 'https://github.com/CUinspace233/mark-it-down-app',
             target: '_blank',
             icon: 'i-simple-icons-github',
             color: 'neutral',
@@ -93,3 +93,7 @@
     </UPageSection>
   </div>
 </template>
+
+<script setup lang="ts">
+const { t } = useI18n();
+</script>

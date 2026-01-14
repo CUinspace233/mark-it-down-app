@@ -1,0 +1,11 @@
+{
+  "welcome": "Welcome to MarkItDown Online",
+  "description": "An online tool that allows you to convert documents to Markdown.",
+  "keywords": "MarkItDown, MarkItDown Online, Markdown, docx, Convert, Document, Online Tool",
+  "upload": "Click or drag to upload",
+  "convert": "Convert Now",
+  "getStarted": "Get Started",
+  "viewOnGitHub": "View on GitHub",
+  "readyToBuild": "Ready to convert your documents to Markdown?",
+  "ctaDescription": "Start converting your documents to Markdown now."
+}

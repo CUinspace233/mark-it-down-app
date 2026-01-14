@@ -1,19 +1,20 @@
-<script setup>
+<script setup lang="ts">
+const { t, locale } = useI18n();
 useHead({
   meta: [{ name: 'viewport', content: 'width=device-width, initial-scale=1' }],
-  link: [{ rel: 'icon', href: '/favicon.ico' }],
+  link: [{ rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
   htmlAttrs: {
-    lang: 'en'
+    lang: locale.value
   }
 });
 
-const title = 'Nuxt Starter Template';
-const description =
-  'A production-ready starter template powered by Nuxt UI. Build beautiful, accessible, and performant applications in minutes, not hours.';
+const title = t('welcome');
+const description = t('description');
 
 useSeoMeta({
   title,
   description,
+  keywords: t('keywords'),
   ogTitle: title,
   ogDescription: description,
   ogImage: 'https://ui.nuxt.com/assets/templates/nuxt/starter-light.png',
@@ -29,15 +30,15 @@ useSeoMeta({
         <NuxtLink to="/">
           <AppLogo class="w-auto h-6 shrink-0" />
         </NuxtLink>
-
-        <TemplateMenu />
       </template>
 
       <template #right>
+        <LocaleSelector />
+
         <UColorModeButton />
 
         <UButton
-          to="https://github.com/nuxt-ui-templates/starter"
+          to="https://github.com/CUinspace233/mark-it-down-app"
           target="_blank"
           icon="i-simple-icons-github"
           aria-label="GitHub"
@@ -51,16 +52,25 @@ useSeoMeta({
       <NuxtPage />
     </UMain>
 
-    <USeparator icon="i-simple-icons-nuxtdotjs" />
+    <USeparator />
 
     <UFooter>
       <template #left>
-        <p class="text-sm text-muted">Built with Nuxt UI • © {{ new Date().getFullYear() }}</p>
+        <div class="flex flex-col gap-1">
+          <p class="text-sm text-muted">
+            Powered by
+            <a class="underline" href="https://github.com/microsoft/markitdown" target="_blank">Microsoft MarkItDown</a>
+          </p>
+        </div>
       </template>
 
       <template #right>
+        <p class="text-sm text-muted">
+          Built by <a href="https://github.com/CUinspace233" target="_blank">CUinspace233</a> • ©
+          {{ new Date().getFullYear() }}
+        </p>
         <UButton
-          to="https://github.com/nuxt-ui-templates/starter"
+          to="https://github.com/CUinspace233/mark-it-down-app"
           target="_blank"
           icon="i-simple-icons-github"
           aria-label="GitHub"

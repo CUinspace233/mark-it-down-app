@@ -1,0 +1,11 @@
+{
+  "welcome": "欢迎使用 MarkItDown Online",
+  "description": "文档转 Markdown 的在线工具",
+  "keywords": "MarkItDown, MarkItDown Online, docx, Markdown, 转换, 文档, 在线工具",
+  "upload": "点击或拖拽上传文件",
+  "convert": "开始转换",
+  "getStarted": "开始使用",
+  "viewOnGitHub": "在 GitHub 上查看",
+  "readyToBuild": "准备好将你的文档转换为 Markdown 了吗？",
+  "ctaDescription": "立即开始转换你的文档为 Markdown。"
+}
